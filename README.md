@@ -80,4 +80,4 @@ Then open http://localhost:8000. You can also open `index.html` directly in a br
 
 ## Author
 
-Designed and built by [Emmanuel Opoku-Adjei](https://chiefopoku.github.io/portfolio/). The project began as a portfolio project at Holberton School.
+Designed and built by [Emmanuel Opoku-Adjei](https://eopokuadjei.com/). The project began as a portfolio project at Holberton School.
